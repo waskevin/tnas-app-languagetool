@@ -1,0 +1,9 @@
+services:
+  languagetool:
+    image: 
+erikvl87/languagetool
+:
+6.8
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
