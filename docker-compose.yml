@@ -1,0 +1,11 @@
+services:
+  languagetool:
+    image: erikvl87/languagetool:6.8
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
+      Java_Xms: ${JAVA_XMS:-256m}
+      Java_Xmx: ${JAVA_XMX:-512m}
+      langtool_pipelinePrewarming: ${PIPELINE_PREWARMING:-false}
+    ports:
+      - "10052:8010"
